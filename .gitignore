@@ -1,0 +1,20 @@
+# Local hosting metadata and credentials
+/.openai/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+
+# dist/ contains the application source. Keep it in Git.

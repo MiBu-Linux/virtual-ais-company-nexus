@@ -1,0 +1,25 @@
+#tour{position:relative;overflow:hidden;height:calc(100dvh - 70px);min-height:440px;background:linear-gradient(160deg,#405370,#142037);isolation:isolate}
+body.walk{overflow:hidden;height:100dvh;display:flex;flex-direction:column}
+.walk header{flex:none}.walk #tour{flex:1;min-height:0}.walk main,body:not(.walk) #tour{display:none}
+#world{width:100%;height:100%;display:block;cursor:grab;outline:none;touch-action:none}#world:active{cursor:grabbing}
+#tour:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(#10142f44,transparent 19%,transparent 73%,#080d20aa),radial-gradient(ellipse at center,transparent 55%,#040c232e);z-index:1}
+.glass,.person{position:absolute;background:#111626e8;border:1px solid #ffffff36;box-shadow:0 6px 24px #10162a38;backdrop-filter:blur(14px);border-radius:16px;z-index:3}
+#zone{top:22px;right:3%;padding:10px 16px;line-height:1.45}#zone svg{color:#baa7ff;width:22px;height:22px}#zone small{display:block;font-size:12px}
+.tools{top:22px;left:3%;direction:ltr;gap:3px;padding:5px}.tools button{padding:9px}.tools button:last-child{background:#ffffff15;direction:rtl}
+#quick{right:3%;bottom:25px;padding:14px 18px;width:280px}#quick .bar{margin:8px 0 0;height:5px}#quick button{padding:6px 10px}#quick b{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#quick small{font-size:13px}
+#guide{bottom:25px;left:3%;font-size:13px;gap:20px;padding:12px 16px;pointer-events:none}kbd{border:1px solid #ffffff52;background:#ffffff13;border-radius:5px;padding:2px 6px;font:600 12px monospace;letter-spacing:1px;margin-left:4px}#guide svg{height:16px}
+#markers{position:absolute;inset:0;pointer-events:none;z-index:2}.person{pointer-events:auto;font-size:14px;transform:translate(-50%,-100%);white-space:nowrap;padding:5px 12px;gap:6px;border-radius:10px;background:#141931ea}.person:after{content:'';position:absolute;top:100%;border:5px solid transparent;border-top-color:#171831}.person:hover{background:#7454da}.person[hidden],#focusbar:empty{display:none}.person.on{border-color:#5bf0c4;color:#7af7cf}.person svg{width:15px}
+#focusbar{bottom:97px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 9px}
+#pad{display:none;position:absolute;bottom:18px;left:3%;z-index:4;grid-template-columns:repeat(3,40px);gap:3px}#pad button{background:#11172ddd;padding:0;width:40px;height:40px;touch-action:none;user-select:none;border:1px solid #fff4}#pad button:first-child{grid-column:2}#pad button:nth-child(2){grid-column:1}
+#mapGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}#mapGrid button{background:#222439;justify-content:start;padding:9px;text-align:right}#mapGrid button:hover{background:#483879}#mapGrid small{display:block;font-size:12px}.deskPreview{background:#0d1222;padding:16px;border:1px solid #554b88;border-radius:10px;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(min-width:881px){.walk header{padding:0 3%;gap:3%}}
+@media(max-width:1030px){#guide{gap:10px}#guide span:last-child{display:none}}
+@media(max-width:880px),(pointer:coarse){#pad{display:grid}#guide{display:none}#quick{width:min(48%,265px);padding:10px;bottom:18px}#focusbar{bottom:123px}#quick small{font-size:11px}#quick b{font-size:13px}.tools,#zone{top:12px}#zone{padding:6px 10px;font-size:13px}.tools button{padding:7px}.tools{gap:0}.person{font-size:12px;padding:4px 8px}#zone small{font-size:11px}}
+@media(max-width:520px){#zone svg{display:none}#zone{padding:6px 8px}.tools button{font-size:12px}.tools svg{width:17px}#mapGrid button{font-size:12px}#mapGrid .avatar{display:none}.title{flex-wrap:wrap}.walk header{padding:7px 3%}.walk nav button{padding:4px}}
+.person{transition:background .15s;border-color:#a9b5d46e}.glass #where{font-size:14px}#zone{cursor:default}
+#tour:after{background:linear-gradient(#10142f3d,transparent 19%,transparent 73%,#080d20a6),radial-gradient(ellipse at center,transparent 55%,#040c232e)}
+#world{image-rendering:auto}
+#perf{position:absolute;z-index:4;bottom:95px;left:3%;color:#9df6d8;background:#0a1023de;direction:ltr;font:13px monospace;border:1px solid #fff3}
+#perf[hidden]{display:none}
+#tour .glass,#tour .person{backdrop-filter:none}
+@media(max-width:880px){#perf{left:10px;bottom:167px}}
